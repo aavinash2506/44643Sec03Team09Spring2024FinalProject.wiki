@@ -19,3 +19,10 @@ The target users of the task manager app are professionals and students seeking 
 - **Avinash Vengalasetti:** will work on backend
 - **Tejesh Reddy Veeramreddy:** will work on UI
 - **Venkata Sai Sandeep Nirujogi:** will work on UI
+
+### Project WBS
+1. Decided the project objective
+2. Created GitHub repository
+3. Updated Readme file
+4. Created a wiki for the repository
+5. Created Project WBS
