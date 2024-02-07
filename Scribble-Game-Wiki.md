@@ -20,8 +20,8 @@ The scribble game targets young adults and teenagers highly engaged with mobile 
 - **Venkata Sai Sandeep Nirujogi:** will work on UI
 
 ### Project WBS
-- **Decide the project objective
-- ** Create GitHub repository
-- **Update Readme file
-- **Create a wiki for the repository
-- **Create Project WBS
+- Decide the project objective
+- Create GitHub repository
+- Update Readme file
+- Create a wiki for the repository
+- Create Project WBS
